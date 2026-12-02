@@ -1,7 +1,7 @@
 <h1>Wilton Aguiar</h1>
  
- <li> Desenvolvedor, Atualmente focado em Laravel, Tailwind css, 
-   <li> Trabalhando como Analista de sistemas na empresa Berp sistemas (2023 - Ago 2025)
+ <li> Desenvolvedor 
+   <li> Trabalhando como Assistente de dados na empresa Jtel 
  <li> Nos tempos livres, gosto de jogos competitivos e de viajar 🎮🛫
   
 <hr>
